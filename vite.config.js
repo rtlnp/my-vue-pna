@@ -10,6 +10,7 @@ export default defineConfig({
     vue(),
     vueDevTools(),
   ],
+  base: '/my-vue-pna/',
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))
